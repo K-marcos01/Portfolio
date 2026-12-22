@@ -19,6 +19,10 @@
     --accent-glow: rgba(56, 189, 248, 0.15);
     --border-color: rgba(255, 255, 255, 0.1);
     --border-hover: rgba(56, 189, 248, 0.4);
+    --accent-gradient: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    --text-gradient: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
 }
 
 /* Thème Clair */
@@ -33,4 +37,8 @@
     --accent-glow: rgba(2, 132, 199, 0.1);
     --border-color: rgba(0, 0, 0, 0.1);
     --border-hover: rgba(2, 132, 199, 0.4);
+    --accent-gradient: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+    --text-gradient: linear-gradient(135deg, #0284c7 0%, #4f46e5 100%);
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.12);
+    --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.15);
 }

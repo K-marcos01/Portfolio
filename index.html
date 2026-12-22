@@ -3,13 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Marcos Kpanou | Développeur Web & Full-Stack Junior</title>
-    
-    <!-- Meta SEO & Open Graph (Partage LinkedIn / WhatsApp) -->
-    <meta name="description" content="Portfolio de Marcos Kpanou, étudiant en L3 Informatique spécialisation Développement Full-Stack à CODA (Orléans). Projets PHP, JS, TypeScript, APIs REST/GraphQL & SQL.">
-    <meta property="og:title" content="Marcos Kpanou - Portfolio Full-Stack">
-    <meta property="og:description" content="Découvrez mes projets académiques et mes compétences en développement web full-stack.">
+    <title>Marcos Kpanou | Étudiant Développeur Full Stack, stage de 6 mois dès le 15/02/2027</title>
+    <meta name="description" content="Portfolio de Marcos Kpanou, étudiant en Bachelor 3 Développement Full Stack à CODA (Orléans), orienté back-end : NestJS, PHP, PostgreSQL, Docker. Recherche un stage de 6 mois dès le 15/02/2027 (Paris, Orléans et alentours).">
+    <meta name="theme-color" content="#07090e">
+    <meta property="og:title" content="Marcos Kpanou | Portfolio Full Stack">
+    <meta property="og:description" content="Projets NestJS, React, PHP, PostgreSQL et Docker. Recherche un stage de 6 mois dès le 15/02/2027.">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307090e'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' fill='%2338bdf8'%3EMK%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 
     <!-- CSS Modulaires -->
     <link rel="stylesheet" href="css/variables.css">
@@ -25,9 +30,10 @@
 
     <!-- FontAwesome (Icônes Web) -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <noscript><style>.section{opacity:1;transform:none}</style></noscript>
 </head>
-<body>
 
+<body>
     <!-- HEADER / NAVIGATION -->
 <header class="navbar" id="navbar">
     <div class="container navbar__content">
@@ -58,17 +64,16 @@
         <div class="container hero__grid">
             <div class="hero__text">
                 <div class="badge badge--status">
-                    <span class="status-dot"></span> Recherche de stage & opportunités Full-Stack
+                    <span class="status-dot"></span> Stage de 6 mois dès le 15/02/2027, Paris, Orléans et alentours
                 </div>
                 <h1 class="hero__title">
                     Bonjour, je suis <br>
                     <span class="text-gradient">Marcos Kpanou</span>
                 </h1>
-                <h2 class="hero__subtitle">Développeur Web & Full-Stack Junior</h2>
+                <h2 class="hero__subtitle">Étudiant Développeur Full Stack, orienté back-end</h2>
                 <p class="hero__description">
-                    Étudiant en 3e année d'informatique à l'École CODA (Orléans). Je conçois des applications web robustes, de la modélisation de bases de données (SQL/NoSQL) jusqu'aux APIs REST et interfaces front-end. À la recherche d'une alternance ou d'un stage pour m'investir sur des projets concrets.
+                    Étudiant en Bachelor 3 à l'École CODA (Orléans). Je construis des applications web de bout en bout : API REST, authentification, bases de données relationnelles, interfaces React et conteneurisation avec Docker. Je cherche un stage de 6 mois pour progresser sur des projets réels, en équipe.
                 </p>
-
                 <div class="hero__buttons">
                     <a href="assets/Marcos_Kpanou_CV.pdf" download class="btn btn--primary">
                         <i class="fa-solid fa-download"></i> Télécharger mon CV
@@ -78,48 +83,40 @@
                     </a>
                 </div>
             </div>
-
             <div class="hero__card">
                 <div class="profile-frame">
-                    <img src="assets/images/profile.jpg" alt="Marcos Kpanou" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <img src="assets/images/profile.jpg" alt="Portrait de Marcos Kpanou" class="profile-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
                     <div class="profile-fallback">MK</div>
                 </div>
                 <div class="profile-info">
                     <h3>Marcos Kpanou</h3>
-                    <p>L3 Informatique — CODA Orléans</p>
+                    <p>Bachelor 3 Informatique, CODA Orléans</p>
                     <div class="tags-container">
-                        <span class="tag">PHP / JS</span>
-                        <span class="tag">TypeScript</span>
-                        <span class="tag">Express.js</span>
-                        <span class="tag">SQL / MongoDB</span>
+                        <span class="tag">NestJS / TypeScript</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Docker</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
    <!--  SECTION COMPÉTENCES  -->
 <section class="section skills" id="skills">
     <div class="container">
         <div class="section-header text-center">
             <h2 class="section-title">Mes Compétences</h2>
-            <p class="section-subtitle">Les technologies et outils que j'utilise au quotidien</p>
+            <p class="section-subtitle">Les technologies que j'utilise dans mes projets, avec mon niveau actuel</p>
         </div>
-
         <!-- Onglets de filtrage -->
         <div class="skills-tabs">
-            <button class="tab-btn active" data-tab="fullstack">Full-Stack & APIs</button>
-            <button class="tab-btn" data-tab="databases">Bases de Données</button>
-            <button class="tab-btn" data-tab="tools">Outils & Environnement</button>
+            <button class="tab-btn active" data-tab="frontend">Front-end</button>
+            <button class="tab-btn" data-tab="backend">Back-end & BDD</button>
+            <button class="tab-btn" data-tab="tools">Outils</button>
         </div>
-
-        <!-- Contenu des Onglets -->
         <div class="skills-content">
-            
-            <!-- Tab 1: Full-Stack -->
-            <div class="tab-pane active" id="tab-fullstack">
+            <div class="tab-pane active" id="tab-frontend">
                 <div class="skills-progress-grid">
-                    
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
@@ -132,20 +129,46 @@
                             <div class="skill-fill level-advanced" style="width: 90%;"></div>
                         </div>
                     </div>
-
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
                                 <i class="fa-brands fa-js"></i>
-                                <span>JavaScript ES6+</span>
+                                <span>JavaScript</span>
                             </div>
                             <span class="skill-level-badge">Intermédiaire</span>
                         </div>
                         <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 75%;"></div>
+                            <div class="skill-fill level-intermediate" style="width: 70%;"></div>
                         </div>
                     </div>
-
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <div class="skill-info-left">
+                                <i class="fa-solid fa-code"></i>
+                                <span>TypeScript</span>
+                            </div>
+                            <span class="skill-level-badge">Bases</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill level-beginner" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <div class="skill-info-left">
+                                <i class="fa-brands fa-react"></i>
+                                <span>React</span>
+                            </div>
+                            <span class="skill-level-badge">Bases</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill level-beginner" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-pane" id="tab-backend">
+                <div class="skills-progress-grid">
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
@@ -158,66 +181,18 @@
                             <div class="skill-fill level-intermediate" style="width: 70%;"></div>
                         </div>
                     </div>
-
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
                                 <i class="fa-brands fa-node-js"></i>
-                                <span>Express.js</span>
+                                <span>Node.js / NestJS</span>
                             </div>
-                            <span class="skill-level-badge">Intermédiaire</span>
+                            <span class="skill-level-badge">Bases</span>
                         </div>
                         <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 65%;"></div>
+                            <div class="skill-fill level-beginner" style="width: 40%;"></div>
                         </div>
                     </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-solid fa-code"></i>
-                                <span>TypeScript</span>
-                            </div>
-                            <span class="skill-level-badge">Bases solides</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-beginner" style="width: 60%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-brands fa-python"></i>
-                                <span>Python</span>
-                            </div>
-                            <span class="skill-level-badge">Intermédiaire</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-solid fa-diagram-project"></i>
-                                <span>GraphQL</span>
-                            </div>
-                            <span class="skill-level-badge">Intermédiaire</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 65%;"></div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-            <!-- Tab 2: Databases -->
-            <div class="tab-pane" id="tab-databases">
-                <div class="skills-progress-grid">
-                    
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
@@ -230,40 +205,22 @@
                             <div class="skill-fill level-intermediate" style="width: 70%;"></div>
                         </div>
                     </div>
-
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
                                 <i class="fa-solid fa-server"></i>
-                                <span>MySQL / MariaDB</span>
+                                <span>MySQL</span>
                             </div>
                             <span class="skill-level-badge">Intermédiaire</span>
                         </div>
                         <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 75%;"></div>
+                            <div class="skill-fill level-intermediate" style="width: 70%;"></div>
                         </div>
                     </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-solid fa-leaf"></i>
-                                <span>MongoDB Atlas</span>
-                            </div>
-                            <span class="skill-level-badge">Intermédiaire</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 65%;"></div>
-                        </div>
-                    </div>
-
                 </div>
             </div>
-
-            <!-- Tab 3: Tools -->
             <div class="tab-pane" id="tab-tools">
                 <div class="skills-progress-grid">
-                    
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
@@ -273,10 +230,33 @@
                             <span class="skill-level-badge">Régulier</span>
                         </div>
                         <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 75%;"></div>
+                            <div class="skill-fill level-intermediate" style="width: 70%;"></div>
                         </div>
                     </div>
-
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <div class="skill-info-left">
+                                <i class="fa-brands fa-docker"></i>
+                                <span>Docker</span>
+                            </div>
+                            <span class="skill-level-badge">Bases</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill level-beginner" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <div class="skill-info-left">
+                                <i class="fa-solid fa-gears"></i>
+                                <span>GitHub Actions (CI)</span>
+                            </div>
+                            <span class="skill-level-badge">Bases</span>
+                        </div>
+                        <div class="skill-track">
+                            <div class="skill-fill level-beginner" style="width: 40%;"></div>
+                        </div>
+                    </div>
                     <div class="skill-bar-item">
                         <div class="skill-info">
                             <div class="skill-info-left">
@@ -289,135 +269,100 @@
                             <div class="skill-fill level-advanced" style="width: 85%;"></div>
                         </div>
                     </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-solid fa-desktop"></i>
-                                <span>Laragon / XAMPP</span>
-                            </div>
-                            <span class="skill-level-badge">Serveur Local</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-intermediate" style="width: 70%;"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar-item">
-                        <div class="skill-info">
-                            <div class="skill-info-left">
-                                <i class="fa-solid fa-cubes"></i>
-                                <span>VirtualBox</span>
-                            </div>
-                            <span class="skill-level-badge">Virtualisation</span>
-                        </div>
-                        <div class="skill-track">
-                            <div class="skill-fill level-beginner" style="width: 60%;"></div>
-                        </div>
-                    </div>
-
                 </div>
             </div>
-
         </div>
     </div>
 </section>
-
 <!-- SECTION PROJETS -->
 <section class="section projects" id="projects">
     <div class="container">
         <div class="section-header text-center">
             <h2 class="section-title">Réalisations & Projets</h2>
-            <p class="section-subtitle">Sélection de mes travaux full-stack et architecturaux</p>
+            <p class="section-subtitle">Mes projets en cours, présentés tels qu'ils sont : prototypes, versions en amélioration et projet de soutenance</p>
         </div>
-
         <div class="projects-track" id="projects-track">
-            
-            <!-- Projet Phare : Tendly (Mis en avant sur toute la largeur) -->
             <article class="project-card featured">
                 <div class="project-card__header">
-                    <span class="project-category">Architecture & Sécurité / Santé</span>
-                    <span class="status-badge status--confidential">Projet Confidentiel</span>
+                    <span class="project-category">Plateforme web · Gestion d'interventions</span>
+                    <span class="status-badge status--dev">Prototype</span>
                 </div>
-                <h3 class="project-title">Veille Bienveillante (Tendly)</h3>
+                <h3 class="project-title">Portail d'interventions (PEP)</h3>
                 <p class="project-desc">
-                    Plateforme de veille intelligente pour les proches et les aidants, conçue pour faire face aux enjeux de canicules et d'isolement. Architecture backend sécurisée, conteneorisée et pilotée par des flux stricts sous Node.js et TypeScript.
+                    Plateforme de devis et de suivi d'interventions entre prestataires et clients : API REST, authentification JWT avec rôles, workflow de statuts historisé et interface React. Devis PDF et notifications e-mail prévus.
                 </p>
                 <div class="project-techs">
-                    <span class="tech-node">Node.js</span>
+                    <span class="tech-nest">NestJS</span>
                     <span class="tech-ts">TypeScript</span>
+                    <span class="tech-react">React</span>
+                    <span class="tech-postgres">PostgreSQL</span>
                     <span class="tech-docker">Docker</span>
-                    <span class="tech-git">Git</span>
+                    <span class="tech-ci">GitHub Actions</span>
                 </div>
                 <div class="project-actions">
-                    <button class="btn-case-study" data-project="tendly">
+                    <button class="btn-case-study" data-project="pep">
                         <i class="fa-solid fa-circle-info"></i> Étude de cas
                     </button>
-                    <span class="confidential-badge">
-                        <i class="fa-solid fa-lock"></i> Accès restreint
-                    </span>
-                </div>
-            </article>
-
-            <!-- Projet : Mediconnet -->
-            <article class="project-card">
-                <div class="project-card__header">
-                    <span class="project-category">E-Santé</span>
-                    <span class="status-badge status--dev">En cours</span>
-                </div>
-                <h3 class="project-title">Application de Téléconsultation</h3>
-                <p class="project-desc">
-                    Plateforme médicale pour la gestion des dossiers patients, intégration d'un accès rapide par QR Code et authentification renforcée.
-                </p>
-                <div class="project-techs">
-                    <span class="tech-php">PHP</span>
-                    <span class="tech-js">JavaScript</span>
-                    <span class="tech-mysql">MySQL</span>
-                </div>
-                <div class="project-actions">
-                    <button class="btn-case-study" data-project="mediconnet">
-                        <i class="fa-solid fa-circle-info"></i> Étude de cas
-                    </button>
-                    <a href="https://github.com/K-marcos01/Mediconnet_App" target="_blank" rel="noopener" class="btn-github">
-                        <i class="fa-brands fa-github"></i> Code Source
+                    <a href="https://github.com/K-marcos01/pep-portail-interventions" target="_blank" rel="noopener" class="btn-github">
+                        <i class="fa-brands fa-github"></i> Code source
                     </a>
                 </div>
             </article>
-
-            <!-- Projet : E-Tool -->
+            <article class="project-card">
+                <div class="project-card__header">
+                    <span class="project-category">Annuaire · Restauration</span>
+                    <span class="status-badge status--dev">En développement</span>
+                </div>
+                <h3 class="project-title">PointeResto</h3>
+                <p class="project-desc">
+                    Guide des restaurants de Pointe-Noire : menus, avis sur les plats, favoris, localisation et espace restaurateur.
+                </p>
+                <div class="project-techs">
+                    <span class="tech-php">PHP 8</span>
+                    <span class="tech-postgres">PostgreSQL</span>
+                    <span class="tech-redis">Redis</span>
+                    <span class="tech-docker">Docker</span>
+                </div>
+                <div class="project-actions">
+                    <button class="btn-case-study" data-project="pointeresto">
+                        <i class="fa-solid fa-circle-info"></i> Étude de cas
+                    </button>
+                    <a href="https://github.com/K-marcos01/PointeResto" target="_blank" rel="noopener" class="btn-github">
+                        <i class="fa-brands fa-github"></i> Code source
+                    </a>
+                </div>
+            </article>
             <article class="project-card">
                 <div class="project-card__header">
                     <span class="project-category">E-Commerce</span>
-                    <span class="status-badge status--dev">En cours</span>
+                    <span class="status-badge status--dev">En amélioration</span>
                 </div>
-                <h3 class="project-title">Plateforme E-Commerce (E-Tool)</h3>
+                <h3 class="project-title">E-Tool</h3>
                 <p class="project-desc">
-                    Boutique en ligne avec double interface (back-office administrateur complet et parcours d'achat client optimisé).
+                    Marketplace artisanale avec commandes transactionnelles, verrouillage du stock et protections CSRF/XSS.
                 </p>
                 <div class="project-techs">
                     <span class="tech-php">PHP</span>
-                    <span class="tech-js">JavaScript</span>
-                    <span class="tech-mysql">MySQL</span>
+                    <span class="tech-postgres">PostgreSQL</span>
+                    <span class="tech-docker">Docker</span>
                 </div>
                 <div class="project-actions">
                     <button class="btn-case-study" data-project="etool">
                         <i class="fa-solid fa-circle-info"></i> Étude de cas
                     </button>
-                    <a href="https://e-tool.rf.gd" target="_blank" rel="noopener" class="btn-demo">
-                        <i class="fa-solid fa-arrow-up-right-from-square"></i> Démo Live
+                    <a href="https://github.com/K-marcos01/E-tool-Version-b-ta-" target="_blank" rel="noopener" class="btn-github">
+                        <i class="fa-brands fa-github"></i> Code source
                     </a>
                 </div>
             </article>
-
-            <!-- Projet : LabGenius -->
             <article class="project-card">
                 <div class="project-card__header">
-                    <span class="project-category">Bio-Informatique</span>
-                    <span class="status-badge status--done">Terminé</span>
+                    <span class="project-category">E-Santé · Projet d'équipe</span>
+                    <span class="status-badge status--dev">Prototype</span>
                 </div>
-                <h3 class="project-title">Séquenceur ADN/ARN (LabGenius)</h3>
+                <h3 class="project-title">Mediconnect</h3>
                 <p class="project-desc">
-                    Outil web scientifique de traitement et d'analyse de brins nucléotidiques adossé à une base de données relationnelle.
+                    Plateforme de téléconsultation réalisée en équipe. J'ai coordonné le groupe et développé l'inscription et la connexion des utilisateurs.
                 </p>
                 <div class="project-techs">
                     <span class="tech-php">PHP</span>
@@ -425,55 +370,52 @@
                     <span class="tech-mysql">MySQL</span>
                 </div>
                 <div class="project-actions">
-                    <button class="btn-case-study" data-project="labgenius">
+                    <button class="btn-case-study" data-project="mediconnect">
                         <i class="fa-solid fa-circle-info"></i> Étude de cas
                     </button>
-                    <a href="https://github.com/K-marcos01/healys-portal" target="_blank" rel="noopener" class="btn-github">
-                        <i class="fa-brands fa-github"></i> Code Source
+                    <a href="https://github.com/K-marcos01/Mediconnet_App" target="_blank" rel="noopener" class="btn-github">
+                        <i class="fa-brands fa-github"></i> Code source
                     </a>
                 </div>
             </article>
-
-            <!-- Projet : Codons -->
             <article class="project-card">
                 <div class="project-card__header">
-                    <span class="project-category">Bio-Informatique</span>
-                    <span class="status-badge status--done">Terminé</span>
+                    <span class="project-category">Projet de soutenance</span>
+                    <span class="status-badge status--dev">En conception</span>
                 </div>
-                <h3 class="project-title">Convertisseur de Codons</h3>
+                <h3 class="project-title">MedScope</h3>
                 <p class="project-desc">
-                    Application de traduction génétique automatisée avec gestion sécurisée des sessions et profils utilisateurs.
+                    Plateforme d'entraînement et d'examens blancs pour étudiants en santé. Phase actuelle : cahier des charges, modélisation des données et schéma SQL.
                 </p>
                 <div class="project-techs">
-                    <span class="tech-php">PHP</span>
                     <span class="tech-mysql">MySQL</span>
+                    <span class="tech-mongo">MongoDB</span>
+                    <span class="tech-php">PHP / Symfony (prévu)</span>
                 </div>
                 <div class="project-actions">
-                    <button class="btn-case-study" data-project="codons">
+                    <button class="btn-case-study" data-project="medscope">
                         <i class="fa-solid fa-circle-info"></i> Étude de cas
                     </button>
-                    <a href="https://github.com/K-marcos01" target="_blank" rel="noopener" class="btn-github">
-                        <i class="fa-brands fa-github"></i> GitHub
+                    <a href="https://github.com/K-marcos01/MedScope" target="_blank" rel="noopener" class="btn-github">
+                        <i class="fa-brands fa-github"></i> Code source
                     </a>
                 </div>
             </article>
-
         </div>
+        <p class="projects-note">D'autres projets académiques (PHP / MySQL) sont disponibles sur mon <a href="https://github.com/K-marcos01" target="_blank" rel="noopener">GitHub</a>.</p>
     </div>
-
     <!-- Modale Étude de Cas -->
-    <div class="modal" id="project-modal">
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
         <div class="modal-overlay"></div>
         <div class="modal-content">
-            <button class="modal-close" aria-label="Fermer">&times;</button>
-            <h2 id="modal-title">Titre de l'étude de cas</h2>
+            <button class="modal-close" aria-label="Fermer la fenêtre">&times;</button>
+            <h2 id="modal-title">Étude de cas</h2>
             <div class="modal-body" id="modal-body-content">
                 <!-- Contenu injecté dynamiquement -->
             </div>
         </div>
     </div>
 </section>
-
     <!--  PARCOURS ACADÉMIQUE  -->
     <section class="section academic" id="academic">
         <div class="container">
@@ -519,77 +461,12 @@
                         <span class="timeline-date">2022 - 2023</span>
                         <h3>Baccalauréat Série C (Scientifique)</h3>
                         <h4>Complexe Scolaire Christ-Roi</h4>
-                        <p>Mention : <strong>Assez-bien</strong>. Solide formation en mathématiques et sciences physiques.</p>
+                        <p>Mention : <strong>Assez bien</strong>. Solide formation en mathématiques et sciences physiques.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-
-    <!--  MODALES ÉTUDES DE CAS  -->
-    <!-- Modale Mediconnet -->
-    <div class="modal" id="modal-mediconnet">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2>Étude de cas : Mediconnet (Téléconsultation)</h2>
-            <div class="modal-body">
-                <h3><i class="fa-solid fa-bullseye"></i> Objectif du projet</h3>
-                <p>Faciliter l'accès au dossier médical d'un patient lors d'une téléconsultation d'urgence grâce à une identification instantanée par QR Code.</p>
-                
-                <h3><i class="fa-solid fa-gears"></i> Architecture & Conception</h3>
-                <p>Développement sous architecture MVC native en PHP. Séparation claire entre les contrôleurs de logique métier et la vue interface utilisateur.</p>
-
-                <h3><i class="fa-solid fa-lightbulb"></i> Défis techniques</h3>
-                <ul>
-                    <li>Génération dynamique et sécurisée de QR Codes uniques rattachés à chaque identifiant patient.</li>
-                    <li>Gestion de la confidentialité et sécurisation de la session utilisateur.</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modale E-Tool -->
-    <div class="modal" id="modal-etool">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2>Étude de cas : Site E-Commerce E-Tool</h2>
-            <div class="modal-body">
-                <h3><i class="fa-solid fa-bullseye"></i> Objectif du projet</h3>
-                <p>Créer un magasin en ligne performant doté d'un catalogue produit fluide pour l'acheteur et d'un back-office complet pour le gestionnaire de stock.</p>
-                
-                <h3><i class="fa-solid fa-gears"></i> Fonctionnalités clés</h3>
-                <p>Interface Administrateur (CRUD Produits, gestion du stock) et Interface Client (Panier dynamique, recherche et filtres).</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modale LabGenius -->
-    <div class="modal" id="modal-labgenius">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2>Étude de cas : LabGenius (Séquenceur ADN/ARN)</h2>
-            <div class="modal-body">
-                <h3><i class="fa-solid fa-bullseye"></i> Objectif du projet</h3>
-                <p>Mettre à disposition des étudiants et chercheurs un outil en ligne d'analyse, de transcription et de traduction de séquences génétiques.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- Modale Codons -->
-    <div class="modal" id="modal-codons">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2>Étude de cas : Recherche d'Acides Aminés</h2>
-            <div class="modal-body">
-                <h3><i class="fa-solid fa-bullseye"></i> Objectif du projet</h3>
-                <p>Permettre la conversion rapide d'une séquence de triplets de nucléotides (codons) en acides aminés correspondants.</p>
-            </div>
-        </div>
-    </div>
 
     <!--  FOOTER & CONTACT  -->
     <footer class="footer" id="contact">
@@ -598,25 +475,20 @@
                 <a href="#hero" class="navbar__logo">
                     <span class="logo-accent">M</span>K<span class="logo-dot">.</span>
                 </a>
-                <p>Marcos J. Kpanou — Développeur Web Junior & Full-Stack</p>
-                <p class="location"><i class="fa-solid fa-location-dot"></i> Orléans, France</p>
+                <p>Marcos J. Kpanou, étudiant développeur full stack</p>
+                <p class="location"><i class="fa-solid fa-location-dot"></i> Orléans, France · mobile à Paris et en Centre-Val de Loire</p>
             </div>
-
             <div class="footer__contact">
                 <h3>Me contacter directement</h3>
                 <div class="contact-links">
                     <a href="mailto:kpanoumarcos07@gmail.com" class="contact-item">
                         <i class="fa-solid fa-envelope"></i> kpanoumarcos07@gmail.com
                     </a>
-                    <a href="mailto:marcos.kpanou@coda-student.school" class="contact-item">
-                        <i class="fa-solid fa-graduation-cap"></i> marcos.kpanou@coda-student.school
-                    </a>
                     <a href="https://wa.me/33759054273" target="_blank" rel="noopener" class="contact-item whatsapp-link">
                         <i class="fa-brands fa-whatsapp"></i> +33 7 59 05 42 73
                     </a>
                 </div>
             </div>
-
             <div class="footer__socials">
                 <h3>Retrouvez-moi sur</h3>
                 <a href="https://github.com/K-marcos01" target="_blank" rel="noopener" class="social-btn">
@@ -624,12 +496,10 @@
                 </a>
             </div>
         </div>
-
         <div class="footer__bottom text-center">
             <p>&copy; 2026 Marcos Kpanou. Tous droits réservés.</p>
         </div>
     </footer>
-
     <!-- Script JavaScript Principal (ES6 Module) -->
     <script type="module" src="js/main.js"></script>
 </body>

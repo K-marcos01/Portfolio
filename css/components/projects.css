@@ -28,7 +28,7 @@
                 border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Mise en valeur du Projet Phare (Tendly) */
+/* Mise en valeur du projet phare (PEP) */
 .project-card.featured {
     grid-column: span 2;
     background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-card-hover) 100%);
@@ -148,6 +148,20 @@
 .tech-js { color: #D4B800; border-color: rgba(247, 223, 30, 0.3); }
 .tech-mysql { color: #4479A1; border-color: rgba(68, 121, 161, 0.3); }
 .tech-html { color: #E34F26; border-color: rgba(227, 79, 38, 0.3); }
+.tech-nest { color: #E0234E; border-color: rgba(224, 35, 78, 0.3); }
+.tech-react { color: #61DAFB; border-color: rgba(97, 218, 251, 0.3); }
+.tech-postgres { color: #5B8DB8; border-color: rgba(91, 141, 184, 0.3); }
+.tech-redis { color: #DC382D; border-color: rgba(220, 56, 45, 0.3); }
+.tech-mongo { color: #47A248; border-color: rgba(71, 162, 72, 0.3); }
+.tech-ci { color: #8b949e; border-color: rgba(139, 148, 158, 0.3); }
+
+.projects-note {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+.projects-note a { color: var(--accent-color); text-decoration: underline; }
 
 /* Actions */
 .project-actions {

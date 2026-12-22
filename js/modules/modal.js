@@ -1,4 +1,4 @@
-/*  MODULE : GESTION DES MODALES  */
+/*  MODULE : GESTION DES MODALES (ÉTUDES DE CAS)  */
 export function initModal() {
     const modal = document.getElementById('project-modal');
     if (!modal) return;
@@ -8,101 +8,116 @@ export function initModal() {
     const triggerBtns = document.querySelectorAll('.btn-case-study');
     const modalTitle = document.getElementById('modal-title');
     const modalBody = document.getElementById('modal-body-content');
+    let lastFocused = null;
 
-    // Dictionnaire des contenus d'études de cas
+    // Contenus des études de cas : uniquement ce qui est réellement présent dans le code
     const caseStudies = {
-        tendly: {
-            title: "Étude de cas : Tendly (Projet de Soutenance CDA)",
+        pep: {
+            title: "Étude de cas : Portail d'interventions (PEP)",
             content: `
-                <h3>1. Contexte & Cadrage du Projet</h3>
-                <p>Développement de <strong>Tendly</strong>, une application de veille bienveillante dédiée aux proches et aux aidants. Le projet a été sélectionné après une phase de benchmark rigoureuse pour répondre à des problématiques sociétales concrètes (canicules, vieillissement de la population). Il est calibré pour couvrir l'ensemble des compétences professionnelles requises sur une période de 19 semaines.</p>
-                
-                <h3>2. Architecture & Choix Techniques</h3>
+                <h3>Contexte</h3>
+                <p>Les petites entreprises de service ont besoin de planifier leurs interventions et de produire des devis, et leurs clients veulent suivre l'avancement et échanger avec les intervenants. PEP réunit ces besoins dans une seule plateforme. Le projet est au stade de prototype.</p>
+                <h3>Architecture et choix techniques</h3>
                 <ul>
-                    <li><strong>Backend :</strong> Choix de <strong>Node.js 24 LTS</strong> (maintenu jusqu'en avril 2028) pour garantir la pérennité de l'application.</li>
-                    <li><strong>Langage :</strong> <strong>TypeScript 6.0.3</strong>, épinglé avec précision pour assurer une parfaite compatibilité avec les outils d'analyse statique.</li>
-                    <li><strong>Conteneurisation :</strong> Utilisation de <strong>Docker</strong> et Docker Compose sous Windows 11 Pro pour isoler les services et garantir un environnement reproductible.</li>
-                    <li><strong>Tests d'API :</strong> Intégration de l'outil <strong>Bruno (v4.2.1)</strong> après vérification de sa licence MIT et de son empreinte cryptographique SHA256.</li>
+                    <li><strong>API :</strong> NestJS et TypeScript, avec Prisma comme ORM sur PostgreSQL.</li>
+                    <li><strong>Sécurité :</strong> authentification JWT, mots de passe hachés avec bcrypt, rôles (prestataire, client, administrateur) contrôlés côté serveur, validation des données entrantes.</li>
+                    <li><strong>Workflow des devis :</strong> statuts encadrés (brouillon, envoyé, accepté, en cours, terminé) avec historique des changements.</li>
+                    <li><strong>Interface :</strong> React et TypeScript (Vite), avec routes protégées selon le rôle.</li>
+                    <li><strong>Outillage :</strong> Docker Compose pour l'environnement local, CI GitHub Actions, documentation du besoin et des user stories.</li>
                 </ul>
-
-                <h3>3. Méthodologie & Qualité Logicielle</h3>
-                <ul>
-                    <li><strong>Sécurité Git :</strong> Authentification par clés SSH (ed25519) et commits signés via l'adresse noreply de GitHub pour préserver la confidentialité.</li>
-                    <li><strong>Workflow de Développement :</strong> Utilisation de branches thématiques, de Pull Requests et d'une stratégie de fusion par <em>squash</em> afin de garantir un historique de commit propre et auditable.</li>
-                    <li><strong>Qualité de Code :</strong> Configuration stricte de l'environnement avec <strong>ESLint</strong> et <strong>Prettier</strong> pour automatiser le formatage et éliminer toute dette technique.</li>
-                </ul>
-
-                <h3>4. Statut du Projet</h3>
-                <p><em>Projet académique de fin d'études en cours de réalisation. Le code source est hébergé sur un dépôt privé sécurisé et reste confidentiel jusqu'à la soutenance officielle.</em></p>
+                <h3>Prévu</h3>
+                <p>Génération des devis en PDF, notifications par e-mail et tests automatisés du workflow de statuts.</p>
             `
         },
-        mediconnet: {
-            title: "Étude de cas : Mediconnet",
+        pointeresto: {
+            title: "Étude de cas : PointeResto",
             content: `
-                <h3>Objectif du projet</h3>
-                <p>Simplifier et sécuriser l'accès aux dossiers de téléconsultation médicale à l'aide de QR Codes uniques.</p>
-                <h3>Stack & Sécurité</h3>
-                <p>Développé en PHP natif couplé à JavaScript et MySQL, garantissant une architecture claire et modulaire.</p>
+                <h3>Contexte</h3>
+                <p>Un annuaire des restaurants de Pointe-Noire où l'on consulte les menus, note les plats, met des restaurants en favoris et laisse des commentaires. Les restaurateurs disposent d'un espace pour gérer leur fiche. Le projet est en cours de développement.</p>
+                <h3>Architecture et choix techniques</h3>
+                <ul>
+                    <li><strong>Back-end :</strong> PHP 8.3 sans framework, avec une architecture MVC écrite pour le projet.</li>
+                    <li><strong>Données :</strong> PostgreSQL 16, requêtes préparées (PDO) et cache Redis.</li>
+                    <li><strong>Accès :</strong> jetons signés et rôles distincts (client, restaurateur).</li>
+                    <li><strong>Médias :</strong> envoi d'images avec vérification du type de fichier.</li>
+                    <li><strong>Outillage :</strong> Docker Compose avec Nginx, CI GitHub Actions avec tests, plan de tests rédigé.</li>
+                </ul>
             `
         },
         etool: {
             title: "Étude de cas : E-Tool",
             content: `
-                <h3>Architecture E-Commerce</h3>
-                <p>Mise en place d'une double interface (Back-office administrateur robuste et Front-office client ergonomique).</p>
-                <p>Hébergement distant et gestion rigoureuse des bases de données relationnelles.</p>
+                <h3>Contexte</h3>
+                <p>Une marketplace artisanale avec des boutiques, des produits et des commandes. La version actuelle est en cours d'amélioration.</p>
+                <h3>Points techniques</h3>
+                <ul>
+                    <li><strong>Commandes :</strong> traitées dans une transaction, avec verrouillage des lignes de stock pour éviter les ventes en double.</li>
+                    <li><strong>Sécurité :</strong> requêtes préparées PDO, protection CSRF, échappement des sorties contre le XSS, cookies de session durcis (HttpOnly, SameSite) et mots de passe hachés.</li>
+                    <li><strong>Déploiement :</strong> Docker, base PostgreSQL hébergée sur Neon, secrets injectés par variables d'environnement et dossiers de configuration inaccessibles depuis le web.</li>
+                </ul>
             `
         },
-        labgenius: {
-            title: "Étude de cas : LabGenius",
+        mediconnect: {
+            title: "Étude de cas : Mediconnect",
             content: `
-                <h3>Approche Bio-Informatique</h3>
-                <p>Conception d'un outil web scientifique capable de simuler le séquençage de brins ADN/ARN et d'analyser des acides aminés.</p>
+                <h3>Contexte et mon rôle</h3>
+                <p>Plateforme de téléconsultation réalisée en équipe. J'ai coordonné le groupe et développé la partie back-end d'inscription et de connexion des utilisateurs.</p>
+                <h3>Stack</h3>
+                <p>PHP, JavaScript et MySQL. Le projet est au stade de prototype.</p>
+                <h3>Ce que je ferais ensuite</h3>
+                <ul>
+                    <li>Valider toutes les données côté serveur et renforcer la gestion des sessions.</li>
+                    <li>Contrôler les droits d'accès par rôle, notamment pour les comptes de médecins.</li>
+                    <li>Implémenter l'accès au dossier par QR code, prévu mais pas encore réalisé.</li>
+                </ul>
             `
         },
-        codons: {
-            title: "Étude de cas : Recherche d'Acides Aminés",
+        medscope: {
+            title: "Étude de cas : MedScope (projet de soutenance)",
             content: `
-                <h3>Fonctionnalités clés</h3>
-                <p>Algorithmes de conversion de codons génétiques en acides aminés sécurisés par un système d'authentification utilisateur rigoureux.</p>
+                <h3>Contexte</h3>
+                <p>Une plateforme d'entraînement et d'examens blancs destinée aux étudiants en santé. Le projet est en phase de conception.</p>
+                <h3>Livrables actuels</h3>
+                <ul>
+                    <li>Cahier des charges et analyse des besoins.</li>
+                    <li>Règles métier et modélisation des données (MySQL et MongoDB), avec schéma SQL.</li>
+                    <li>Diagrammes UML, dont les cas d'usage.</li>
+                    <li>Organisation du travail en Kanban avec GitFlow.</li>
+                </ul>
+                <h3>Prévu</h3>
+                <p>Développement en PHP avec Symfony et conteneurisation avec Docker.</p>
             `
         }
     };
 
     function openModal(projectKey) {
         const data = caseStudies[projectKey];
-        if (data && modalTitle && modalBody) {
-            modalTitle.textContent = data.title;
-            modalBody.innerHTML = data.content;
-        }
+        if (!data) return;
+        modalTitle.textContent = data.title;
+        modalBody.innerHTML = data.content;
+        lastFocused = document.activeElement;
         modal.classList.add('active');
         document.body.style.overflow = 'hidden';
+        if (closeBtn) closeBtn.focus();
     }
 
     function closeModal() {
         modal.classList.remove('active');
         document.body.style.overflow = '';
+        if (lastFocused) lastFocused.focus();
     }
 
     triggerBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
-            const projectKey = btn.getAttribute('data-project');
-            openModal(projectKey);
+            openModal(btn.getAttribute('data-project'));
         });
     });
 
-    if (closeBtn) {
-        closeBtn.addEventListener('click', closeModal);
-    }
-    
-    if (overlay) {
-        overlay.addEventListener('click', closeModal);
-    }
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (overlay) overlay.addEventListener('click', closeModal);
 
     window.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && modal.classList.contains('active')) {
-            closeModal();
-        }
+        if (e.key === 'Escape' && modal.classList.contains('active')) closeModal();
     });
 }
