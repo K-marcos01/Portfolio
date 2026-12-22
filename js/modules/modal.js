@@ -76,7 +76,7 @@ export function initModal() {
             title: "Étude de cas : MedScope (projet de soutenance)",
             content: `
                 <h3>Contexte</h3>
-                <p>Une plateforme d'entraînement et d'examens blancs destinée aux étudiants en santé. Le projet est en phase de conception.</p>
+                <p>Une plateforme d'entraînement et d'examens blancs destinée aux étudiants en santé. Le projet est en phase de conception et son code source est confidentiel : je ne présente ici que la démarche.</p>
                 <h3>Livrables actuels</h3>
                 <ul>
                     <li>Cahier des charges et analyse des besoins.</li>
